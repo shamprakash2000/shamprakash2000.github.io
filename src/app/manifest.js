@@ -1,4 +1,4 @@
-const BASE_URL = "https://shamprakash2000.github.io/shamprakashk-portfolio";
+import { BASE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 

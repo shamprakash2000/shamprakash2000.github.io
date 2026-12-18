@@ -3,6 +3,7 @@ import Script from "next/script";
 import "./globals.css";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import { BASE_URL } from "@/lib/site";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -11,7 +12,6 @@ const poppins = Poppins({
   variable: "--font-poppins",
 });
 
-const BASE_URL = "https://shamprakash2000.github.io/shamprakashk-portfolio";
 const GA_ID = "G-TGQGMRSXVD";
 
 export const metadata = {

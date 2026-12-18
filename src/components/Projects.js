@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import styles from "../styles/Projects.module.css";
 import data from "@/data/data";
 import ScrollReveal from "./ScrollReveal";
@@ -32,6 +33,9 @@ export default function Projects() {
                   ))}
                 </div>
                 <div className={styles.fcLinks}>
+                  <Link href={`/projects/${project.slug}/`} className={styles.fcLink}>
+                    Details →
+                  </Link>
                   {project.code && (
                     <a href={project.code} target="_blank" rel="noopener noreferrer" className={styles.fcLink}>
                       GitHub →
@@ -62,6 +66,9 @@ export default function Projects() {
                   ))}
                 </div>
                 <div className={styles.ccLinks}>
+                  <Link href={`/projects/${project.slug}/`} className={styles.ccLink}>
+                    Details →
+                  </Link>
                   {project.code && (
                     <a href={project.code} target="_blank" rel="noopener noreferrer" className={styles.ccLink}>
                       GitHub →

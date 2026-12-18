@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shamprakash2000.github.io/shamprakashk-portfolio/sitemap.xml
+Sitemap: https://shamprakash2000.github.io/sitemap.xml
