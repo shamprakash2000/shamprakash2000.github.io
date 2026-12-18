@@ -16,7 +16,7 @@ import { GiHoneycomb } from "react-icons/gi";
 import { VscVscode } from "react-icons/vsc";
 
 import vercel from "../../public/images/vercel.jpg";
-import bookstore from "../../public/images/BOOK sTORE.jpg";
+import bookstore from "../../public/images/book-store.jpg";
 import reward from "../../public/images/reward.jpg";
 import farmland from "../../public/images/farmland.jpg";
 import image_profile from "../../public/images/Sham.png";
