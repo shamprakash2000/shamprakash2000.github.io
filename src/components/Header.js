@@ -58,7 +58,7 @@ export default function Header() {
   return (
     <header className={`${styles.header} ${scrolled ? styles.scrolled : ""}`}>
       <div className={`${styles.inner} container`}>
-        <Link href="#home" className={styles.logo}>
+        <Link href="/#home" className={styles.logo}>
           <span className={styles.logoText}>SP</span>
         </Link>
 
@@ -66,7 +66,7 @@ export default function Header() {
           {data.navigation.filter(n => n.section !== "Home").map((nav, i) => (
             <Link
               key={i}
-              href={nav.link}
+              href={`/${nav.link}`}
               className={`${styles.navLink} ${activeSection === nav.section ? styles.activeLink : ""}`}
             >
               {nav.section}
@@ -111,7 +111,7 @@ export default function Header() {
         {data.navigation.map((nav, i) => (
           <Link
             key={i}
-            href={nav.link}
+            href={`/${nav.link}`}
             className={`${styles.mobileNavLink} ${activeSection === nav.section ? styles.activeMobileLink : ""}`}
             onClick={() => setMenuOpen(false)}
           >

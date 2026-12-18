@@ -208,6 +208,7 @@ const data = {
   projects: [
     {
       title: "DataPilot",
+      slug: "datapilot",
       subtitle: "Ask questions, get answers — from documents and databases",
       description:
         "AI backend with RAG pipelines, ReAct agents, and MCP tool integration — enabling natural language to SQL with safety guardrails, semantic document search via Pinecone, persistent memory in PostgreSQL, and real-time SSE streaming, all exposed as a standalone MCP server.",
@@ -218,6 +219,7 @@ const data = {
     },
     {
       title: "DataPilot MCP",
+      slug: "datapilot-mcp",
       subtitle: "RAG + Database Knowledge Server over MCP",
       description:
         "Spring Boot MCP server exposing RAG (document ingestion + Pinecone vector search) and database query tools to any LLM host. Documents are chunked, embedded via Gemini API, and retrieved by semantic similarity — no chat model inside the server.",
@@ -227,6 +229,7 @@ const data = {
     },
     {
       title: "DataPilot UI",
+      slug: "datapilot-ui",
       subtitle: "React Frontend for DataPilot",
       description:
         "React + TypeScript + Vite frontend built to interact with the DataPilot backend. Clean chat interface consuming the Spring AI REST APIs with real-time conversation support.",
@@ -235,6 +238,7 @@ const data = {
     },
     {
       title: "Gemini MCP Server",
+      slug: "gemini-mcp-server",
       subtitle: "Model Context Protocol Database Tool Server",
       description:
         "Standalone Spring Boot app exposing database query tools over MCP/SSE. LLM-agnostic — connects to Claude Desktop, Cursor, or any MCP host. Enforces SELECT-only safety, row caps, and table allowlists.",
@@ -243,6 +247,7 @@ const data = {
     },
     {
       title: "Vercel Clone",
+      slug: "vercel-clone",
       subtitle: "Integrated System for Deployment",
       description:
         "A microservices-based pipeline that fetches a React project from GitHub, automates the build process, uploads compiled builds to Cloudflare R2, and hosts them on specified ports with custom configuration.",
@@ -252,6 +257,7 @@ const data = {
     },
     {
       title: "Book Store",
+      slug: "book-store",
       subtitle: "Microservices Backend for Book Management",
       description:
         "A microservices-based backend using Java Spring Boot for scalable and modular design, with MongoDB for data persistence and Redis for caching to improve performance and responsiveness.",
@@ -261,6 +267,7 @@ const data = {
     },
     {
       title: "FarmLand",
+      slug: "farmland",
       subtitle: "E-commerce Platform for Agricultural Products",
       description:
         "A full-stack MERN marketplace with product listings, order management, secure payments, and a responsive UI. Used to teach practical full-stack development to students.",
@@ -270,6 +277,7 @@ const data = {
     },
     {
       title: "Reward Points Exchange",
+      slug: "reward-points-exchange",
       subtitle: "Blockchain-Based Loyalty Platform",
       description:
         "A Web3 application on the Ethereum blockchain enabling users to swap reward points across organizations via crypto token exchange and cross-entity trading.",
