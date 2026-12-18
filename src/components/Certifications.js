@@ -18,7 +18,7 @@ export default function Certifications() {
                 <div className={styles.logoWrap}>
                   <Image
                     src={cert.logo}
-                    alt={cert.organization}
+                    alt={`${cert.organization} logo`}
                     width={36}
                     height={36}
                     className={styles.logoImage}

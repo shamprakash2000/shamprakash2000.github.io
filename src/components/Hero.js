@@ -87,18 +87,18 @@ export default function Hero() {
               <Link
                 href={data.socialLinks.github}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className={styles.socialLink}
-                aria-label="GitHub"
+                aria-label="Sham Prakash K on GitHub"
               >
                 <FaGithub />
               </Link>
               <Link
                 href={data.socialLinks.linkedin}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 className={styles.socialLink}
-                aria-label="LinkedIn"
+                aria-label="Sham Prakash K on LinkedIn"
               >
                 <FaLinkedin />
               </Link>
@@ -117,7 +117,7 @@ export default function Hero() {
             <div className={styles.imageInner}>
               <Image
                 src={data.image}
-                alt={data.name}
+                alt={`${data.name}, ${data.role}`}
                 width={340}
                 height={340}
                 className={styles.profileImage}
