@@ -76,6 +76,7 @@ const jsonLd = {
   sameAs: [
     "https://github.com/shamprakash2000",
     "https://www.linkedin.com/in/sham-prakash-k",
+    "https://dev.to/shamprakash2000",
   ],
   knowsAbout: [
     "Java", "Spring Boot", "GraphQL", "REST APIs", "Microservices",
